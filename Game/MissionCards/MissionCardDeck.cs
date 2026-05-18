@@ -100,7 +100,10 @@ namespace Game.MissionCards
         /// </summary>
         public void ShuffleDeck()
         {
-            new Random().Shuffle<MissionCard>(Deck.ToArray());
+            var array = Deck.ToArray();
+            new Random().Shuffle<MissionCard>(array);
+            Deck.Clear();
+            Deck.AddRange(array);
         }
     }
 }

@@ -17,5 +17,10 @@ namespace Game.GameMat
         public CargoHold(CrewDice crew) : base(crew)
         {
         }
+
+        /// <summary>
+        /// The crew locked in the cargo hold by Saffron
+        /// </summary>
+        public CrewDice Crew => _crew;
     }
 }

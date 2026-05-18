@@ -5,7 +5,7 @@ namespace Game.GameMat
 {
     public abstract class GameMatCrewContainer : GameMatContainer
     {
-        private CrewDice _crew;
+        protected CrewDice _crew;
 
         protected GameMatCrewContainer()
         {

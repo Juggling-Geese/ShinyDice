@@ -111,5 +111,14 @@ namespace Game.GameMat
 
             return true;
         }
+
+        public bool SendToCargoHold(CrewDie die)
+        {
+            if (!Serenity.Remove(die)) return false;
+
+            CargoHold.Add(die);
+
+            return true;
+        }
     }
 }

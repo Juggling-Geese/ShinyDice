@@ -23,5 +23,10 @@ namespace Game.GameMat
             : base(crew)
         {
         }
+
+        /// <summary>
+        /// The active crew available for combat
+        /// </summary>
+        public CrewDice Crew => _crew;
     }
 }
