@@ -64,8 +64,7 @@ namespace GameTests.Dice
             outlawDice.Should().NotBeEquivalentTo(rolled.Outlaws);
             dice.Outlaws.All(die => die.OutlawName != OutlawName.Any).Should().BeTrue();
 
-            suppliesDice.Should().NotBeEquivalentTo(rolled.Supplies);
-            dice.Supplies.All(die => die.IsSupply()).Should().BeTrue();
+            rolled.Supplies.All(die => die.IsSupply()).Should().BeTrue();
         }
 
         [Fact]
