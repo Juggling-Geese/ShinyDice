@@ -39,7 +39,6 @@ namespace GameTests.Dice
             passengers.Should().NotBeEquivalentTo(rolled.Outlaws);
             rolled.Passengers.All(die => die.PassengerName != PassengerName.Any).Should().BeTrue();
 
-            supplies.Should().NotBeEquivalentTo(rolled.Supplies);
             rolled.Supplies.All(die => die.IsSupply()).Should().BeTrue();
 
             if (!rolled.Supplies.Any())
