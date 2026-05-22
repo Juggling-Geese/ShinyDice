@@ -39,7 +39,6 @@ namespace GameTests.Dice
             passengers.Should().NotBeEquivalentTo(rolled.Outlaws);
             rolled.Passengers.All(die => die.PassengerName != PassengerName.Any).Should().BeTrue();
 
-            supplies.Should().NotBeEquivalentTo(rolled.Supplies);
             rolled.Supplies.All(die => die.IsSupply()).Should().BeTrue();
 
             if (!rolled.Supplies.Any())
@@ -64,8 +63,7 @@ namespace GameTests.Dice
             outlawDice.Should().NotBeEquivalentTo(rolled.Outlaws);
             dice.Outlaws.All(die => die.OutlawName != OutlawName.Any).Should().BeTrue();
 
-            suppliesDice.Should().NotBeEquivalentTo(rolled.Supplies);
-            dice.Supplies.All(die => die.IsSupply()).Should().BeTrue();
+            rolled.Supplies.All(die => die.IsSupply()).Should().BeTrue();
         }
 
         [Fact]

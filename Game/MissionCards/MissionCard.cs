@@ -58,7 +58,7 @@ namespace Game.MissionCards
 
             foreach (var requirement in Requirements)
             {
-                if (availableDice.Any(die => die == requirement)) return false;
+                if (!availableDice.Any(die => die == requirement)) return false;
                 availableDice.Remove(requirement);
             }
 
